@@ -90,20 +90,38 @@ The OLDA-Bench is based on our previous work (environment code base) published i
 
 ## 📚 Citation
 
+If you use OLDA-Bench or the code in this repository for your research, please cite the following paper.
+
+Feng, L., Chen, G., Chen, H. *et al.* An Interpretable AI System for Oral Leukoplakia Progression: From Early Screening to Lesion Delineation. *npj Digit. Med.* **9**, 833 (2026). https://doi.org/10.1038/s41746-026-02859-0
+
 ```bibtex
-@article{feng2026oldabench,
-  title   = {An Interpretable {AI} System for Oral Leukoplakia Progression: From Early Screening to Lesion Delineation},
-  author  = {Feng, Linfei and Chen, Guanyu and Chen, Huabao and Luo, Susu and
-             Li, Xuanyu and Liu, Aokun and Li, Jinyue and Liu, Huarui and
-             Wang, Yimou and He, Feng and Jiao, Lin and Liu, Yang and
-             Zhang, Yani and Li, Qiankun},
-  journal = {npj Digital Medicine},
-  year    = {2026},
-  volume  = {9},
-  number  = {1},
-  pages   = {833},
-  doi     = {10.1038/s41746-026-02859-0}
+@Article{Feng2026,
+author="Feng, Linfei
+and Chen, Guanyu
+and Chen, Huabao
+and Luo, Susu
+and Li, Xuanyu
+and Liu, Aokun
+and Li, Jinyue
+and Liu, Huarui
+and Wang, Yimou
+and He, Feng
+and Jiao, Lin
+and Liu, Yang
+and Zhang, Yani
+and Li, Qiankun",
+title="An Interpretable AI System for Oral Leukoplakia Progression: From Early Screening to Lesion Delineation",
+journal="npj Digital Medicine",
+year="2026",
+month="Jul",
+day="07",
+volume="9",
+number="1",
+pages="833",
+issn="2398-6352",
+doi="10.1038/s41746-026-02859-0",
+url="https://doi.org/10.1038/s41746-026-02859-0"
 }
 ```
 
-If you use OLDA-Bench or the code in this repository for your research, please cite this paper.
+[Publisher’s recommended citation](https://www.nature.com/articles/s41746-026-02859-0#citeas) · [Download the full BibTeX from Springer Nature](https://citation-needed.springer.com/v2/references/10.1038/s41746-026-02859-0?format=bibtex&flavour=citation)
