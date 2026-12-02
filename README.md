@@ -3,7 +3,10 @@
 
 **An Interpretable AI System for Oral Leukoplakia Progression: From Early Screening to Lesion Delineation**
 
-Our OLDA-Bench paper was accepted by *npj Digital Medicine* on May 28, 2026, and published online on July 7, 2026. [Read the paper](https://doi.org/10.1038/s41746-026-02859-0).
+## 🚀 News
+
+- [07/07/2026] Our OLDA-Bench paper was published online in *npj Digital Medicine*. [Read the paper](https://doi.org/10.1038/s41746-026-02859-0).
+- [05/28/2026] Our OLDA-Bench paper was accepted by *npj Digital Medicine*!
 
 ---
 
