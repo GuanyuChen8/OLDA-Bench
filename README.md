@@ -88,8 +88,22 @@ CUDA_VISIBLE_DEVICES=0,1,2,3 torchrun --nproc_per_node=4 tools/test.py \
 ### 🔹Additional Info
 The OLDA-Bench is based on our previous work (environment code base) published in [*IEEE JBHI CDTM*](https://github.com/qklee-lz/CDTM) and [*OLPR*](https://github.com/qklee-lz/OLPR/).
 
-## Citation
+## 📚 Citation
 
-If you use OLDA-Bench or the code in this repository for your research, please cite the following paper:
+```bibtex
+@article{feng2026oldabench,
+  title   = {An Interpretable {AI} System for Oral Leukoplakia Progression: From Early Screening to Lesion Delineation},
+  author  = {Feng, Linfei and Chen, Guanyu and Chen, Huabao and Luo, Susu and
+             Li, Xuanyu and Liu, Aokun and Li, Jinyue and Liu, Huarui and
+             Wang, Yimou and He, Feng and Jiao, Lin and Liu, Yang and
+             Zhang, Yani and Li, Qiankun},
+  journal = {npj Digital Medicine},
+  year    = {2026},
+  volume  = {9},
+  number  = {1},
+  pages   = {833},
+  doi     = {10.1038/s41746-026-02859-0}
+}
+```
 
-Feng, L., Chen, G., Chen, H. et al. An Interpretable AI System for Oral Leukoplakia Progression: From Early Screening to Lesion Delineation. *npj Digital Medicine* **9**, 833 (2026). [DOI: 10.1038/s41746-026-02859-0](https://doi.org/10.1038/s41746-026-02859-0).
+If you use OLDA-Bench or the code in this repository for your research, please cite this paper.
