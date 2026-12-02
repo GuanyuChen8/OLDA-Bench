@@ -3,6 +3,8 @@
 
 **An Interpretable AI System for Oral Leukoplakia Progression: From Early Screening to Lesion Delineation**
 
+Our OLDA-Bench paper was accepted by *npj Digital Medicine* on May 28, 2026, and published online on July 7, 2026. [Read the paper](https://doi.org/10.1038/s41746-026-02859-0).
+
 ---
 
 ## Overview
@@ -82,3 +84,9 @@ CUDA_VISIBLE_DEVICES=0,1,2,3 torchrun --nproc_per_node=4 tools/test.py \
 
 ### 🔹Additional Info
 The OLDA-Bench is based on our previous work (environment code base) published in [*IEEE JBHI CDTM*](https://github.com/qklee-lz/CDTM) and [*OLPR*](https://github.com/qklee-lz/OLPR/).
+
+## Citation
+
+If you use OLDA-Bench or the code in this repository for your research, please cite the following paper:
+
+Feng, L., Chen, G., Chen, H. et al. An Interpretable AI System for Oral Leukoplakia Progression: From Early Screening to Lesion Delineation. *npj Digital Medicine* **9**, 833 (2026). [DOI: 10.1038/s41746-026-02859-0](https://doi.org/10.1038/s41746-026-02859-0).
